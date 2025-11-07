@@ -1,0 +1,215 @@
+/* App.css */
+
+/* Fondo global */
+body {
+  background-color: #f8f4f0; /* Color de fondo suave */
+}
+
+.cardsnacksplus-container { 
+  display: flex;
+  flex-wrap: wrap; /* permite varias filas */
+  gap: 1.5rem;
+  justify-content: center;
+  padding: 1rem;
+}
+
+.card-item {
+  flex: 1 1 20rem;
+  max-width: 20rem;
+  height: auto;
+  display: flex;
+  flex-direction: column;
+  border-radius: 1.5rem;
+  background-color: white;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+
+.card-item img {
+  width: 100%;
+  height: 8rem; /* altura fija de imagen */
+  object-fit: cover;
+  border-top-left-radius: 1.5rem;
+  border-top-right-radius: 1.5rem;
+}
+
+/* Contenido dentro de la card */
+.card-content {
+  display: flex;
+  flex-direction: column;
+  justify-content: center; /* centrado vertical dentro del contenido */
+  align-items: center;     /* centrado horizontal */
+  padding: 0.25rem;
+  font-size: 0.95rem;
+  text-align: center;
+}
+
+.card-content h3 {
+  margin: 0.1rem 0; /* menos espacio arriba y abajo del título */
+}
+
+.card-content p {
+  margin: 0.1rem 0; /* menos espacio entre párrafos */
+}
+
+/* Botón de añadir al carrito */
+.card-button {
+  margin: 0.5rem auto;
+  padding: 0.4rem 0.8rem;
+  font-size: 0.85rem;
+  border-radius: 9999px;
+  background: linear-gradient(to right, #b67b4a, #8b5e3c);
+  color: white;
+  cursor: pointer;
+  border: none;
+  transition: all 0.3s ease;
+}
+
+.card-button:hover {
+  background: linear-gradient(to right, #c38a5d, #a06b45);
+}
+
+/* Categorías */
+.categories-container {
+  display: flex;
+  justify-content: center; /* centra horizontalmente */
+  flex-wrap: wrap;         /* permite que se envuelvan si no caben */
+  gap: 1.5rem;             /* separación entre botones */
+}
+
+.category-button {
+  background-color: #8b5e3c;
+  color: white;
+  padding: 0.75rem 1.5rem; /* botones un poco más grandes */
+  border-radius: 9999px;
+  font-size: 1.1rem;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+  transition: all 0.3s ease;
+}
+
+.category-button:hover {
+  background-color: #a06b45;
+}
+/* Tarjetas grandes verticales */
+.big-card {
+  width: 80%;
+  background-color: #fff;
+  border-radius: 1.5rem;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.big-card-title {
+  font-size: 2rem;
+  color: #8b5e3c;
+  font-weight: bold;
+  margin-bottom: 1rem;
+}
+
+.big-card-img {
+  width: 100%;
+  max-width: 500px;
+  height: 300px;
+  object-fit: cover;
+  border-radius: 1rem;
+  margin-bottom: 1rem;
+}
+
+.big-card-desc {
+  color: #555;
+  font-size: 1rem;
+  margin-bottom: 1rem;
+}
+
+.big-card-details {
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+  gap: 2rem;
+  margin-bottom: 1rem;
+  text-align: left;
+}
+
+.left-info p {
+  margin: 0.2rem 0;
+}
+
+.right-ingredients h4 {
+  font-weight: bold;
+  color: #8b5e3c;
+  margin-bottom: 0.5rem;
+}
+
+.right-ingredients ul {
+  list-style-type: disc;
+  padding-left: 1.2rem;
+  color: #555;
+}
+
+.big-card-summary {
+  font-style: italic;
+  color: #444;
+  margin: 1rem 0;
+  text-align: center;
+  max-width: 80%;
+}
+/* Tarjetas largas */
+.large-card {
+  background-color: white;
+  border-radius: 1.5rem;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+  padding: 1.5rem;
+  width: 22rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.large-title {
+  font-size: 1.5rem;
+  color: #8b5e3c;
+  font-weight: bold;
+  margin-bottom: 0.5rem;
+}
+
+.large-image {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 1rem;
+  margin-bottom: 0.75rem;
+}
+
+.large-desc {
+  text-align: center;
+  color: #555;
+  margin-bottom: 1rem;
+}
+
+.large-info {
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+  margin-bottom: 1rem;
+}
+
+.large-left p, .large-right p {
+  margin: 0.3rem 0;
+}
+
+.large-right ul {
+  list-style: disc;
+  margin-left: 1rem;
+  color: #555;
+}
+
+.large-summary {
+  color: #666;
+  text-align: center;
+  margin-bottom: 1rem;
+}
+
